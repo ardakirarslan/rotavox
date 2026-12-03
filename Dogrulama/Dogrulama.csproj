@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TopluTasima/TopluTasima.Model/TopluTasima.Model.csproj" />
+    <ProjectReference Include="../HayvanSesleri/HayvanSesleri.Model/HayvanSesleri.Model.csproj" />
+  </ItemGroup>
+</Project>

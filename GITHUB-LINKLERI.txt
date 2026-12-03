@@ -1,0 +1,15 @@
+Nesne Yonelimli Programlama - Ders Odevi
+
+Ana depo:
+https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi
+
+Soru 1 - Interface / Toplu Tasima:
+https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/TopluTasima
+
+Soru 2 - Abstract sinif / Hayvan Sesleri:
+https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/HayvanSesleri
+
+Calisan uygulamalarin ekran goruntuleri:
+https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/ekran-goruntuleri
+
+Kurulum ve kullanim aciklamalari ana depodaki README.md dosyasindadir.

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TopluTasima/TopluTasima.Model/TopluTasima.Model.csproj" />
+  <Project Path="TopluTasima/TopluTasima.WinForms/TopluTasima.WinForms.csproj" />
+  <Project Path="HayvanSesleri/HayvanSesleri.Model/HayvanSesleri.Model.csproj" />
+  <Project Path="HayvanSesleri/HayvanSesleri.WinForms/HayvanSesleri.WinForms.csproj" />
+  <Project Path="Dogrulama/Dogrulama.csproj" />
+</Solution>
