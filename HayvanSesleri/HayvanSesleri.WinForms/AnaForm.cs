@@ -87,7 +87,6 @@ public class AnaForm : Form
     private void SesCikar()
     {
         if (Secili is not Hayvan hayvan) return;
-        // Tek cagrida override edilen ture ozel davranis calisir (polimorfizm).
         gecmis.Items.Add($"{hayvan}: {hayvan.SesCikar()}");
         gecmis.TopIndex = gecmis.Items.Count - 1;
         if (hayvan.SesDosyasi is null)

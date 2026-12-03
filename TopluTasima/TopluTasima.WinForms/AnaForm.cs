@@ -81,7 +81,6 @@ public class AnaForm : Form
         if (secim < 0) { MessageBox.Show("Önce bir araç seçin."); return; }
         try
         {
-            // Somut sinifin turunu sorgulamadan interface uzerinden cagrilir.
             ITasimaAraci arac = araclar[secim];
             gecmis.Items.Add($"[{arac.GuzergahNumarasi}] {islem(arac)}");
             gecmis.TopIndex = gecmis.Items.Count - 1;

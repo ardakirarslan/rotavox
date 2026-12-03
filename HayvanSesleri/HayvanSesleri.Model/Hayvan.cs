@@ -21,7 +21,6 @@ public abstract class Hayvan
         SesDosyasi = Path.GetFullPath(dosya);
     }
 
-    // Her ture ait somut sinif bu metodu yazmak zorundadir.
     public abstract string SesCikar();
     public override string ToString() => $"{Ad} ({Tur})";
 }

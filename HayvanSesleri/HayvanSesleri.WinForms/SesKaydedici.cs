@@ -3,7 +3,6 @@ using System.Text;
 
 namespace HayvanSesleri.WinForms;
 
-// Windows'un yerlesik MCI API'si. Dis paket ya da internet gerektirmez.
 internal sealed class SesKaydedici : IDisposable
 {
     private readonly string takmaAd = "hayvan" + Guid.NewGuid().ToString("N");

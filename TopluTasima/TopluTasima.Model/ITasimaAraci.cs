@@ -1,6 +1,5 @@
 namespace TopluTasima.Model;
 
-// Arayuzun kendisinden nesne olusturulamaz. Her arac bu sozlesmeyi uygular.
 public interface ITasimaAraci
 {
     string AracTuru { get; }

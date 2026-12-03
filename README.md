@@ -33,8 +33,6 @@ dotnet run --project HayvanSesleri/HayvanSesleri.WinForms
 
 Bu, ödev için bir işlem simülasyonudur; gerçek ödeme sistemi veya fiziksel turnike bağlantısı içermez.
 
-![Otobüs çalışma ekranı](ekran-goruntuleri/toplu-tasima-otobus.png)
-![Metro çalışma ekranı](ekran-goruntuleri/toplu-tasima-metro.png)
 
 ## 2. Hayvan Sesleri
 
@@ -47,8 +45,6 @@ Bu, ödev için bir işlem simülasyonudur; gerçek ödeme sistemi veya fiziksel
 
 Kayıtlar `%LOCALAPPDATA%/NesneSonOdev/HayvanSesleri/Kayitlar` altında saklanır. Bu örnekte hayvan listesi ve dosya eşleştirmeleri oturumluk tutulur; uygulamayı tekrar açınca daha önce kaydedilen WAV dosyasını yeniden seçebilirsiniz. Depoda hazır gerçek hayvan sesi veya kişisel mikrofon kaydı yoktur. WAV atanmadan yalnız sesin metni gösterilir.
 
-![Köpek çalışma ekranı](ekran-goruntuleri/hayvan-sesleri-kopek.png)
-![Ördek çalışma ekranı](ekran-goruntuleri/hayvan-sesleri-ordek.png)
 
 ## Doğrulama
 
@@ -58,7 +54,7 @@ dotnet run --project Dogrulama -c Release
 
 - Release derlemesi: 0 uyarı, 0 hata.
 - 24 otomatik model kontrolü: interface çağrıları, kapasite, ücret, tekrar tahsilat engeli, abstract sınıf ve türe özgü sesler.
-- İki uygulama Windows üzerinde açılıp otobüs/metro tahsilatı ve köpek/ördek davranışları kontrol edildi. Yukarıdaki görüntüler çalışan uygulamalardan alındı.
+- İki uygulama Windows üzerinde açılıp otobüs/metro tahsilatı ve köpek/ördek davranışları kontrol edildi.
 - Mikrofon kaydı donanıma ve Windows mikrofon erişimine bağlıdır; mikrofonla kayıt testi yapılmadı.
 
 ## Teknik kaynaklar
