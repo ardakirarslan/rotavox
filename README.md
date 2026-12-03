@@ -1,4 +1,4 @@
-# Toplu Taşıma ve Hayvan Sesleri
+# RotaVox
 
 1 Aralık 2026 tarihli ders ödevi için iki C# Windows Forms uygulaması.
 

@@ -1,15 +1,15 @@
-Toplu Tasima ve Hayvan Sesleri
+RotaVox
 
 Ana depo:
-https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri
+https://github.com/ardakirarslan/rotavox
 
 Soru 1 - Interface / Toplu Tasima:
-https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/TopluTasima
+https://github.com/ardakirarslan/rotavox/tree/main/TopluTasima
 
 Soru 2 - Abstract sinif / Hayvan Sesleri:
-https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/HayvanSesleri
+https://github.com/ardakirarslan/rotavox/tree/main/HayvanSesleri
 
 Calisan uygulamalarin ekran goruntuleri:
-https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/ekran-goruntuleri
+https://github.com/ardakirarslan/rotavox/tree/main/ekran-goruntuleri
 
 Kurulum ve kullanim aciklamalari ana depodaki README.md dosyasindadir.
