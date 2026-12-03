@@ -1,4 +1,4 @@
-# Nesne Yönelimli Programlama - Ders Ödevi
+# Toplu Taşıma ve Hayvan Sesleri
 
 1 Aralık 2026 tarihli ders ödevi için iki C# Windows Forms uygulaması.
 

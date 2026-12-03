@@ -1,15 +1,15 @@
-Nesne Yonelimli Programlama - Ders Odevi
+Toplu Tasima ve Hayvan Sesleri
 
 Ana depo:
-https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi
+https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri
 
 Soru 1 - Interface / Toplu Tasima:
-https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/TopluTasima
+https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/TopluTasima
 
 Soru 2 - Abstract sinif / Hayvan Sesleri:
-https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/HayvanSesleri
+https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/HayvanSesleri
 
 Calisan uygulamalarin ekran goruntuleri:
-https://github.com/ardakirarslan/nesne-yonelimli-programlama-ders-odevi/tree/main/ekran-goruntuleri
+https://github.com/ardakirarslan/toplu-tasima-ve-hayvan-sesleri/tree/main/ekran-goruntuleri
 
 Kurulum ve kullanim aciklamalari ana depodaki README.md dosyasindadir.
